@@ -1,0 +1,5 @@
+{
+  "title": "en common title",
+  "greeting": { "welcome": "en welcome" },
+  "product": { "description": "en product description" }
+}
