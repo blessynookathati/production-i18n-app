@@ -1,18 +1,16 @@
+import dynamic from 'next/dynamic';
 import Head from 'next/head';
-import LanguageSwitcher from '../components/LanguageSwitcher';
-import { useTranslation } from 'react-i18next';
-import LocalizedDemo from '../components/LocalizedDemo';
 
-export default function Home(){
-  const { t } = useTranslation('common');
+// Load the client-only home component without SSR
+const HomeClient = dynamic(() => import('../components/HomeClient'), { ssr: false });
+
+export default function Home() {
   return (
     <>
-      <Head><title>{t('title')}</title></Head>
-      <main className="p-4">
-        <LanguageSwitcher />
-        <h1>{t('greeting.welcome')}</h1>
-        <LocalizedDemo />
-      </main>
+      <Head>
+        <title>Loading...</title>
+      </Head>
+      <HomeClient />
     </>
   );
 }
