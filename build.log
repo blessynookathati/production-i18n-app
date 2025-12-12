@@ -1,0 +1,25 @@
+
+> production-i18n-app@0.1.0 build
+> next build
+
+   ▲ Next.js 16.0.10 (Turbopack)
+
+   Running TypeScript ...
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 6.0s
+   Collecting page data using 7 workers ...
+   Generating static pages using 7 workers (0/4) ...
+   Generating static pages using 7 workers (1/4) 
+   Generating static pages using 7 workers (2/4) 
+   Generating static pages using 7 workers (3/4) 
+ ✓ Generating static pages using 7 workers (4/4) in 12.7s
+   Finalizing page optimization ...
+
+Route (pages)
+┌ ○ / (531 ms)
+├   /_app
+├ ○ /404
+└ ○ /product (11407 ms)
+
+○  (Static)  prerendered as static content
+

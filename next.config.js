@@ -7,3 +7,4 @@ module.exports = {
   },
   reactStrictMode: true,
 }
+module.exports = { turbopack: { root: __dirname } }
