@@ -1,0 +1,5 @@
+{
+  "title": "ja product title",
+  "greeting": { "welcome": "ja welcome" },
+  "product": { "description": "ja product description" }
+}
